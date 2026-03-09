@@ -1,0 +1,2 @@
+Add your Details in Application.prperties file Those are marked as **********
+Add your email id in package = in.liton.service.impl;   = class EmailServiceImpl
